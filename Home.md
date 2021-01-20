@@ -1,1 +1,1 @@
-Welcome to the convertkit-woocommerce wiki!
+The ConvertKit for WooCommerce wiki is a **development-specific** resource. For support-related documentation or assistance, please explore the [ConvertKit Help Center](https://help.convertkit.com/) and/or contact support@convertkit.com
